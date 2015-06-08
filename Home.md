@@ -26,6 +26,18 @@ When object in the database cannot be found then status `404` will be returned.
 }
 ```
 
+### <a name="parameter_missing"></a>Parameter Missing
+
+When trying to create / update object but non of the required parameters is given.
+
+Response status is 400 (bad request).
+
+```json
+{
+    "message": "Parameter Missing"
+}
+```
+
 ### <a name="locales"></a>Locales
 
 You can specify locale for API calls. If you do in the response you will get messages in the language which matches given locale.
