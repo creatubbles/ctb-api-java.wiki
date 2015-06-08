@@ -4,6 +4,7 @@
   * [Sending requests with invalid "access_token"](https://github.com/creatubbles/api/wiki#invalid_access_token)
   * [Accessing forbidden resources](https://github.com/creatubbles/api/wiki#forbidden)
   * [Resource not found](https://github.com/creatubbles/api/wiki#not_found)
+  * [Parameter Missing](https://github.com/creatubbles/api/wiki#parameter_missing)
   * [Locales](https://github.com/creatubbles/api/wiki#locales)
 * [User authentication](https://github.com/creatubbles/api/wiki#authentication)
   * [Sign in](https://github.com/creatubbles/api/wiki#sign_in)
