@@ -121,13 +121,10 @@ Correct (200)
 {
       "id": 33,
       "username": "bob",
-      "first_name": "Bob",
-      "last_name": "Doe",
       "email": "bobdoe@hotmail.org",
       "created_at": "2014-07-07T19:53:35Z",
       "country": "US",
       "role": "parent",
-      "favourite_count": 0,
       "is_teacher": false,
       "newsletter": true,
       "is_loggable": true,
@@ -183,13 +180,10 @@ Correct (200)
 {
       "id": 33,
       "username": "bob",
-      "first_name": "Bob",
-      "last_name": "Doe",
       "email": "bobdoe@hotmail.org",
       "created_at": "2014-07-07T19:53:35Z",
       "country": "US",
       "role": "parent",
-      "favourite_count": 0,
       "is_teacher": false,
       "newsletter": true,
       "is_loggable": true,
@@ -518,17 +512,7 @@ Correct (200)
             "description": "Test by Peter",
             "gallery_type": "user",
             "created_at": "2014-09-04T14:51:29Z",
-            "banner": {
-                "banner": {
-                    "url": "/assets/defaults/gallery.jpg",
-                    "header_retina": {
-                        "url": "/assets/defaults/header_retina_gallery.jpg"
-                    },
-                    "header": {
-                        "url": "/assets/defaults/header_gallery.jpg"
-                    }
-                }
-            },
+            "banner": "/assets/defaults/header_retina_gallery.jpg",
             "is_open_for_all": true,
             "owner_id": 3,
             "owner_type": "User"
@@ -791,12 +775,9 @@ Invalid (422)
 ``` JSON
 {
     "errors": {
-        "name": [
-            "can't be blank"
-        ],
-        "creator_ids": [
-            "can't be blank"
-        ]
+        "created_at_year": ["can't be blank"],
+        "created_at_month": ["can't be blank"],
+        "creator_ids": [ "can't be blank" ]
     }
 }
 ```
