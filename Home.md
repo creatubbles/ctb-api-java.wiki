@@ -240,7 +240,7 @@ Correct (200):
 curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X GET https://www.creatubbles.com/api/v1/sessions/auth_token?access_token=FcxPwwgmyUoPQfnfsEvx
 ```
 
-### <a name="auth_token"></a>Get user token
+### <a name="user_token"></a>Get user token
 
 *Deprecation note:* `user_token` has the same value as `auth_token` but we won't user `auth_token` any more. Soon auth_token request will be deprecated.
 
