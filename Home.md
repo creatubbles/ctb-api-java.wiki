@@ -48,7 +48,7 @@ When you send requests which requires access token application will automaticall
 
 **Important:** If you specify locale in the header it has higher priority than user's locale.
 
-## <a name="authentication"></a>User autentication
+## <a name="authentication"></a>User authentication
 
 **Important:** For both logging in and registration please add `X-Source` header with value `ios` or `android` depending on the device.
 
@@ -157,6 +157,14 @@ Invalid (422)
 curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X POST https://www.creatubbles.com/api/v1/users.json -d '{"user" : { "email" : "test@test.com", "password" : “pass123" }}'
 ```
 
+### <a name="sign_in_token"></a>Signing in with user_token and user_email
+
+In some url's in GET request you can specify user_token and user_email as additional parameters and user will be automatically logged in when accessing this URL.
+
+For example:
+
+`https://www.creatubbles.com/user/1?user_token=abc123&user_email=joe@example.com`
+
 ## <a name="users"></a>Users
 
 ### <a name="users_profile"></a>Get user's profile
@@ -263,13 +271,6 @@ Correct (200):
 curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X GET https://www.creatubbles.com/api/v1/sessions/user_token?access_token=FcxPwwgmyUoPQfnfsEvx
 ```
 
-#### Signing in with user_token and user_email
-
-In some url's in GET request you can specify user_token and user_email as additional parameters and user will be automatically logged in when accessing this URL.
-
-For example:
-
-`https://www.creatubbles.com/user/1?user_token=abc123&user_email=joe@example.com`
 
 ## <a name="creators"></a>Creators
 
