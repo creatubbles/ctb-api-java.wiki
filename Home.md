@@ -232,6 +232,45 @@ Correct (200):
 curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X GET https://www.creatubbles.com/api/v1/sessions/auth_token?access_token=FcxPwwgmyUoPQfnfsEvx
 ```
 
+### <a name="auth_token"></a>Get user token
+
+*Deprecation note:* `user_token` has the same value as `auth_token` but we won't user `auth_token` any more. Soon auth_token request will be deprecated.
+
+Request `GET` to:
+
+`https://www.creatubbles.com/api/v1/sessions/user_token.json`
+
+**Required params:**
+- access_token - user's access token.
+
+**Statuses:**
+- 200 - ok
+- 401 - unauthorised (access_token is invalid)
+
+**Responses:**
+
+Correct (200):
+
+``` JSON
+{
+    "user_token": "YphKLvKqz7pXChCkHnKU"
+}
+```
+
+**Example:**
+
+``` bash
+curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X GET https://www.creatubbles.com/api/v1/sessions/user_token?access_token=FcxPwwgmyUoPQfnfsEvx
+```
+
+#### Signing in with user_token and user_email
+
+In some url's in GET request you can specify user_token and user_email as additional parameters and user will be automatically logged in when accessing this URL.
+
+For example:
+
+`https://www.creatubbles.com/user/1?user_token=abc123&user_email=joe@example.com`
+
 ## <a name="creators"></a>Creators
 
 ### <a name="users_creators"></a>Get user's creators
