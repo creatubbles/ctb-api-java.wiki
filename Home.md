@@ -745,13 +745,12 @@ Request `POST` to:
 `https://www.creatubbles.com/api/v1/creations.json`
 
 **Required params:**
+Nothing, all optional.
+
+**Optional params:**
 - creation - hash which includes following data:
   - name (string)
   - creator_ids (string, i.e.: "831, 332" or just a single string number like "123")
-
-**Optional params:**
-
-Inside `creation` hash:
   - created_at_month (integer, i.e.: 12)
   - created_at_year (integer, i.e.: 2014)
   - url (link to uploaded image)
