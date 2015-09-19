@@ -110,6 +110,8 @@ All params should be wrapped in "user" hash. The hash should contain following d
   - 3 - Fan
 - username
 
+**Notice:** If user type not specified by default "Parent" role will be assigned.
+
 **Statuses:**
 - 200 - ok
 - 422 - unprocessable entity
